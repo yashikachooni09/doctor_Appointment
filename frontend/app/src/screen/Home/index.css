@@ -1,0 +1,127 @@
+.speciality-container {
+    margin-top: 3rem;
+    border-radius: 0.5rem; /* rounded */
+    padding: 1.5rem; /* p-4 */
+    max-width: 1300px;
+}
+
+.speciality-title {
+    color: black;
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.speciality-subtitle {
+    text-align: center;
+    color: #343a40; /* text-dark equivalent */
+    font-size: 13px;
+}
+
+.speciality-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+.speciality-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.speciality-image {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.speciality-name {
+    margin-top: 2px;
+}
+.speciality-image:hover
+{
+     transform: translateY(-5px);
+     transition: transform 0.3s ease;
+}
+
+
+.home-img {
+    height: 75%;
+    object-fit: contain;
+    margin-top: 10px;
+}
+
+/* For Mobile Devices */
+@media (max-width: 576px) {
+    .home-img {
+        height: auto !important;
+        max-height: 250px;
+        width: 100%;
+    }
+    
+}
+
+
+/* .doctor-card {
+  background: rgb(164, 95, 95);
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+} */
+
+/* .doctor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background-color: green;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.doctor{
+    border: 1px solid rgb(197, 197, 247);
+}
+
+.doctor-img{
+    background-color:rgb(234, 240, 255);
+    border-radius: 9px;
+    border:1px solid rgb(211, 225, 255);
+} */
+ .last-container{
+    height:350px;
+    width:1200px;
+ }
+ .doctor-girl{
+    height:390px;
+    margin-left:100px;
+    margin-top: -60px;
+ }
+ .button{
+    margin-left: 50px;
+ }
+
+@media (min-width:992px)
+{
+.appointment-text
+{
+    margin-left:50px;
+    margin-top: -50px;
+}
+.t2{
+    margin-top:-1px;
+    margin-left:50px;
+
+}
+}

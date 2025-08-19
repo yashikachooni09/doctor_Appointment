@@ -1,0 +1,83 @@
+/* .nav-item {
+  position: relative;
+  padding: 8px 12px;
+  color: rgb(206, 67, 67);
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.3s ease;
+  display: inline-block;  
+  border-radius: 5px;
+}
+
+.nav-item.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40%;
+  border-bottom: 2px solid blue;
+} */
+
+@media (max-width: 768px) {
+  .nav-item.active::after {
+    content: none; 
+
+  }
+
+  .nav-item.active {
+background-color: #5f6fff;
+    border-radius: 8px;
+    color: #e8f0fc;
+    padding: 6px 14px;
+    display: inline-block;
+    width: auto;     /* Don’t force fixed width */
+    margin: 0 auto;  /* Optional: to center */
+  }
+}
+
+.dropdown-item:hover .highlight,
+.dropdown-item:focus .highlight,
+.dropdown-item:active .highlight {
+  color: white !important;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus,
+.dropdown-item:active {
+  background-color: #5f6fff !important; /* your desired background color */
+}
+
+
+.login-dropdown-box {
+  width: 220px;
+  position: absolute;
+  top: 60px; /* adjust based on your navbar height */
+  right: 10px; /* adjust if needed */
+  z-index: 999;
+  background-color: white;
+  border: 1px solid #042d7a;
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.custom-btn {
+  border: 1px solid #5f6fff;
+  color: #7b89f2;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.custom-btn:hover {
+  background-color: #7885f8;
+  color: white;
+}
+
+.nav-active {
+  color: #5f6fff !important;
+  text-decoration: underline;
+  text-underline-offset: 4px; /* thoda gap underline aur text ke beech */
+  font-weight: 600;
+}

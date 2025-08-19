@@ -1,0 +1,768 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+}
+
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #5f6fff;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-menu li {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  transition: background 0.3s ease;
+  cursor: pointer;
+  font-size: 16px;
+  gap: 10px;
+}
+.sidebar-menu li a {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar-menu li:hover a {
+  color: #0d6efd;
+}
+
+.sidebar-menu li:hover {
+  background-color: #eef0ff;
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+
+.header h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #6c757d;
+  margin: 0;
+}
+
+.dashboard-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.dashboard-card {
+  border: none;
+  border-radius: 16px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  padding: 30px 20px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+}
+
+.icon-wrapper {
+  font-size: 32px;
+  color: #5f6fff;
+  margin-bottom: 10px;
+}
+
+.dashboard-card h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.dashboard-card span {
+  color: #555;
+  font-size: 15px;
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 10px;
+  }
+
+  .sidebar-menu {
+    display: flex;
+    gap: 15px;
+    flex-direction: row;
+  }
+
+  .sidebar-menu li {
+    margin-bottom: 0;
+    padding: 10px;
+    white-space: nowrap;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  .dashboard-cards {
+    flex-direction: column;
+  }
+}
+
+/* DoctorList.css */
+.table th,
+.table td {
+  vertical-align: middle;
+}
+
+.table img {
+  transition: transform 0.3s ease;
+}
+
+.table img:hover {
+  transform: scale(1.1);
+}
+.doctor-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+
+
+
+/* Dashboard.css */
+
+/* =============== Professional Dashboard Styling =============== */
+
+/* Base Variables */
+:root {
+  --primary-color: #1e3a8a; /* Deep Blue – Trust, Authority */
+  --text-dark: #1e293b;
+  --text-muted: #64748b;
+  --bg-light: #f8fafc;
+  --border-color: #e2e8f0;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --hover-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-light);
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 2rem;
+  color: var(--text-dark);
+}
+
+/* Header */
+.dashboard-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--text-dark);
+}
+
+.dashboard-subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Stats Cards */
+.stat-card {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  transition: all 0.2s ease;
+  text-decoration: none;
+  background-color: white;
+  border: 1px solid var(--border-color);
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--hover-shadow);
+}
+
+.stat-card svg {
+  color: var(--primary-color);
+  margin-right: 1rem;
+}
+
+.stat-info h3 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.stat-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Card Colors – Neutral & Professional */
+.stat-doctors {
+  border-left: 5px solid var(--primary-color);
+  background-color: #f8fafc;
+}
+
+.stat-appointments {
+  border-left: 5px solid #3b82f6;
+  background-color: #f8fafc;
+}
+
+.stat-pending {
+  border-left: 5px solid #d97706;
+  background-color: #f8fafc;
+}
+
+/* Links */
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+/* Section Heading */
+.section-heading {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .stat-card {
+    padding: 1.25rem;
+  }
+
+  .stat-info h3 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .dashboard-content {
+    padding: 1.5rem;
+  }
+
+  .dashboard-title {
+    font-size: 1.5rem;
+  }
+
+  .stat-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .stat-info {
+    margin-top: 0.5rem;
+  }
+}
+
+
+
+/* sidebar */
+.sidebar {
+  width: 230px;
+  background: linear-gradient(180deg, #5f6fff 0%, #3b4cca 100%);
+  padding: 20px 15px;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.logo {
+  color: #fff;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-menu li {
+  margin-bottom: 12px;
+}
+
+.sidebar-link {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  padding: 10px 12px;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.sidebar-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-menu .active .sidebar-link {
+  background-color: rgba(255, 255, 255, 0.2);
+  font-weight: bold;
+}
+
+
+/* all appointment */
+
+.appointments-container {
+  display: flex;
+  background-color: #f9fafc;
+  min-height: 100vh;
+}
+
+/* Sidebar ka right side content */
+.appointments-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.appointments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.count-badge {
+  background-color: #4f46e5;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.table-wrapper {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.appointments-table th,
+.appointments-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.appointments-table thead {
+  background-color: #f3f4f6;
+}
+
+.appointments-table tr:hover {
+  background-color: #f9fafb;
+}
+
+.profile-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Status badges */
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.status-confirmed {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.status-cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.status-pending {
+  background-color: #fef9c3;
+  color: #854d0e;
+}
+
+/* Buttons */
+.btn-action {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-right: 5px;
+  transition: 0.3s;
+}
+
+.btn-confirm {
+  background-color: #16a34a;
+  color: white;
+}
+
+.btn-cancel {
+  background-color: #dc2626;
+  color: white;
+}
+
+.btn-action:hover {
+  opacity: 0.85;
+}
+/* Number column */
+.row-number {
+  font-weight: bold;
+  text-align: center;
+  color: #4f535b; /* gray-500 */
+}
+
+/* Action buttons - professional colors */
+.btn-action {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-right: 5px;
+  transition: 0.3s ease;
+}
+
+.btn-confirm {
+  background-color: #3b82f6; /* soft blue */
+  color: white;
+}
+
+.btn-confirm:hover {
+  background-color: #2563eb; /* darker blue */
+}
+
+.btn-cancel {
+  background-color: #f59e0b; /* amber orange */
+  color: white;
+}
+
+.btn-cancel:hover {
+  background-color: #d97706; /* darker amber */
+}
+
+
+
+
+
+/* all appointmnt */
+
+
+/* =============== Professional Appointments Table Styling =============== */
+
+.appointments-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8fafc; /* Light gray-blue background */
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.appointments-content {
+  flex: 1;
+  padding: 2rem;
+}
+
+.appointments-header h2 {
+  color: #1e293b;
+  margin: 0 0 0.5rem 0;
+  font-size: 1.875rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.header-subtitle {
+  color: #64748b;
+  font-size: 1rem;
+  margin: 0;
+  font-weight: 400;
+}
+
+.table-wrapper {
+  margin-top: 1.75rem;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+/* Table Header - Deep Blue Professional Look */
+.appointments-table thead th {
+  background-color: #5b7dd8; /* Deep blue */
+  color: #ffffff;
+  padding: 1rem 1.25rem;
+  text-align: left;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Table Body */
+.appointments-table tbody tr {
+  border-bottom: 1px solid #f1f5f9;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.appointments-table tbody tr:hover {
+  background-color: #f1f5f9;
+  transform: scale(1.002);
+}
+
+.appointments-table td {
+  padding: 1.1rem 1.25rem;
+  color: #1e293b;
+  font-size: 0.95rem;
+  vertical-align: middle;
+}
+
+/* Profile Cell: Avatar + Name */
+.profile-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.patient-name {
+  font-weight: 500;
+  color: #1e3a8a;
+}
+
+/* Status Badges - Refined & Professional */
+.status-badge {
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-transform: capitalize;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+.status-confirmed {
+  background-color: #ecfdf5;
+  color: #047857;
+  border: 1px solid #abf5d2;
+}
+
+.status-pending {
+  background-color: #fffbeb;
+  color: #92400e;
+  border: 1px solid #fde68a;
+}
+
+.status-cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+}
+
+/* Optional: Add subtle icons via CSS (or use real icons later) */
+.status-confirmed::before {
+  content: "✓";
+  font-size: 0.7em;
+}
+
+.status-cancelled::before {
+  content: "✕";
+  font-size: 0.7em;
+}
+
+/* Responsive Design - Mobile Optimization */
+@media (max-width: 768px) {
+  .appointments-content {
+    padding: 1rem;
+  }
+
+  .appointments-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .table-wrapper {
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .appointments-table thead {
+    display: none;
+  }
+
+  .appointments-table tbody tr {
+    display: block;
+    margin: 0.75rem 0;
+    padding: 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #fff;
+  }
+
+  .appointments-table td {
+    display: flex;
+    padding: 0.6rem 0;
+    border: none;
+  }
+
+  .appointments-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #334155;
+    min-width: 100px;
+  }
+}
+
+/* Loading & Empty States */
+.loading-text,
+.no-appointments {
+  text-align: center;
+  color: #64748b;
+  font-size: 1rem;
+  margin-top: 2.5rem;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.03);
+}
+
+.no-appointments {
+  font-style: italic;
+}
+
+/* Fallback for avatars */
+.avatar[src=""],
+.avatar[src="/default-avatar.png"],
+.avatar[src="/default-doctor.png"] {
+  background-color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: #64748b;
+  border: 1px solid #cbd5e0;
+}
+
+
+
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: #f0f2f5;
+  /* light background */
+  padding: 5px 10px;
+  border-radius: 25px; /* rounded border */
+  max-width: 700px;
+  margin: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 8px 10px;
+  font-size: 16px;
+  flex: 1;
+}
+
+.search-icon {
+  color: #555;
+  margin-right: 8px;
+  font-size: 18px;
+}

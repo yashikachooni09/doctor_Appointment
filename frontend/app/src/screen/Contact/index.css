@@ -1,0 +1,32 @@
+.contact-section {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.contact-card {
+  min-height: 450px;
+}
+
+.contact-img-wrap img {
+  object-fit: cover;
+  height: 100%;
+}
+
+.form-label-custom {
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+}
+
+.contact-form-wrap input,
+.contact-form-wrap textarea {
+  font-size: 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.contact-form-wrap button {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}

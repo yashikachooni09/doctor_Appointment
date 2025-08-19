@@ -1,0 +1,62 @@
+
+.login-box, .register-box {
+    width: 400px;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    margin: 60px auto;  
+    border: 1px solid rgb(197, 197, 197);
+}
+.login-box{
+    margin-top: -70px;
+    
+}
+.register-box{
+    margin-top: -70px;
+}
+
+
+.error-text {
+    color: red;
+    font-size: 0.875rem;
+    margin-top: 5px;
+}
+.custom-login-btn {
+  background-color: rgb(95, 111, 255) !important;
+  color: white !important;
+  width: 300px;
+  height: 40px;
+  border-radius: 8px;
+  border: none;
+}
+
+.login-box input[type="email"],
+.login-box input[type="password"] {
+    background-color: #f8f9fa; /* Light grey */
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    width:300px;
+    padding:8px;
+    transition: background-color 0.3s ease;
+}
+.click{
+color: rgb(95, 111, 255) !important;
+ 
+}
+
+.click {
+  color: rgb(95, 111, 255); /* your desired blue color */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.click:hover {
+  text-decoration: underline;
+}
+
+.error-text {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 4px;
+}

@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+active-link {
+  color: #007bff; /* Primary color */
+  font-weight: 600;
+}
